@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Meir Bank</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://i.postimg.cc/3xjz3f3x/meir-bank-logo.png" type="image/png">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h2 class="login-title">Вход в Meir Bank</h2>
+                <p class="login-subtitle">Введите номер телефона для входа или регистрации</p>
+            </div>
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="phoneNumber" class="form-label">Номер телефона</label>
+                    <input type="tel" id="phoneNumber" class="form-control" placeholder="+7 (777) 123-45-67" required>
+                </div>
+                <button type="submit" class="btn btn--gradient btn--block">Получить код</button>
+                <p class="login-info">Мы отправим SMS с кодом подтверждения на ваш номер.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+    <script>
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyB6Eadd1DnRI2QRdwxKWOU3NFIAwUW0dck",
+            authDomain: "meir-bank.firebaseapp.com",
+            projectId: "meir-bank",
+            storageBucket: "meir-bank.firebasestorage.app",
+            messagingSenderId: "115346736230",
+            appId: "1:115346736230:web:ec7e8f420e2551d518d9a7",
+            measurementId: "G-BG77YHJE5R"
+        };
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const phoneNumber = document.getElementById('phoneNumber').value;
+            // Здесь должна быть логика отправки SMS через Firebase
+            // Для примера просто перенаправляем
+            alert(`Код отправлен на ${phoneNumber}. (В реальной системе это будет Firebase Auth)`);
+            window.location.href = 'wallet.html'; // Перенаправление в кошелек
+        });
+    </script>
+</body>
+</html>

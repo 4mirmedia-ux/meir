@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошелек - Meir Bank</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://i.postimg.cc/3xjz3f3x/meir-bank-logo.png" type="image/png">
+</head>
+<body>
+    <header class="header header--wallet">
+        <div class="container">
+            <div class="header__logo">
+                <span class="header__logo-text">Meir Bank</span>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item"><a href="index.html" class="header__nav-link">Главная</a></li>
+                    <li class="header__nav-item"><a href="about.html" class="header__nav-link">О нас</a></li>
+                    <li class="header__nav-item"><span class="header__nav-user">Привет, User!</span></li> <!-- Здесь будет имя пользователя -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main main--wallet">
+        <div class="container">
+            <section class="wallet-overview">
+                <div class="wallet-balance">
+                    <p class="wallet-balance__label">Ваш баланс</p>
+                    <h2 class="wallet-balance__amount">500 meir</h2> <!-- Начальный баланс -->
+                    <p class="wallet-balance__info">Кредиты зачислены за регистрацию</p>
+                </div>
+                <div class="wallet-actions">
+                    <button class="btn btn--gradient wallet-btn">Передать по номеру</button>
+                    <button class="btn btn--gradient wallet-btn">Передать по коду</button>
+                </div>
+            </section>
+
+            <section class="wallet-transactions">
+                <h3 class="section-title">История транзакций</h3>
+                <table class="transactions-table">
+                    <thead>
+                        <tr>
+                            <th>Дата</th>
+                            <th>Тип</th>
+                            <th>Сумма</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2024-07-17</td>
+                            <td>Приход</td>
+                            <td>+500 meir</td>
+                            <td>Регистрация</td>
+                        </tr>
+                        <!-- Здесь будут добавляться новые транзакции -->
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">&copy; 2024 Meir Bank. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-analytics-compat.js"></script>
+    <script>
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyB6Eadd1DnRI2QRdwxKWOU3NFIAwUW0dck",
+            authDomain: "meir-bank.firebaseapp.com",
+            projectId: "meir-bank",
+            storageBucket: "meir-bank.firebasestorage.app",
+            messagingSenderId: "115346736230",
+            appId: "1:115346736230:web:ec7e8f420e2551d518d9a7",
+            measurementId: "G-BG77YHJE5R"
+        };
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+        const analytics = firebase.analytics();
+    </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - Meir Bank</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://i.postimg.cc/3xjz3f3x/meir-bank-logo.png" type="image/png">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <span class="header__logo-text">Meir Bank</span>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item"><a href="index.html" class="header__nav-link">Главная</a></li>
+                    <li class="header__nav-item"><a href="about.html" class="header__nav-link active">О нас</a></li>
+                    <li class="header__nav-item"><a href="login.html" class="header__nav-link btn btn--gradient">Войти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main main--about">
+        <div class="container">
+            <section class="about-content">
+                <h1 class="section-title">Meir Bank: Человеческое Финансовое Освобождение</h1>
+
+                <h2>Ты не раб системы. Ты — человек.</h2>
+                <p>Современная банковская система построена на <strong>иллюзии</strong>. Деньги не обеспечены ничем, кроме <strong>долга</strong>. Банки создают деньги из воздуха, раздувая кредиты и обесценивая твои сбережения. Это называется <strong>частичное резервирование</strong> — и это ловушка.</p>
+
+                <h2>Ты отдаёшь свою жизнь.</h2>
+                <p>Каждый день ты продаёшь <strong>своё время</strong> на работе, которую не любишь. Ты обмениваешь <strong>свою молодость</strong> на деньги, которые <strong>теряют ценность</strong> с каждым днём. Инфляция — это не абстракция, это <strong>твоя покупательная способность, которая утекает</strong>.</p>
+
+                <h2>Пора остановиться.</h2>
+                <ul>
+                    <li><strong>Банки не хранят ценность.</strong> Они создают долг.</li>
+                    <li><strong>Деньги — это не богатство.</strong> Это обещание, которое не всегда исполняется.</li>
+                    <li><strong>Ты не беден.</strong> Ты эксплуатируем.</li>
+                </ul>
+
+                <h2>Meir Bank — это не банк. Это осознание.</h2>
+                <p>Мы верим, что <strong>ценность — в тебе</strong>. Не в кредитном рейтинге. Не в цифрах на экране. А в том, что ты <strong>жив</strong>. Что ты <strong>существуешь</strong>.</p>
+
+                <h2>Получай 500 meir-кредитов просто за то, что ты есть.</h2>
+                <p>Без работы. Без долгов. Без эксплуатации.<br>
+                Потому что <strong>ты не обязан работать, чтобы жить</strong>.<br>
+                Ты жив — значит, ты имеешь <strong>право на жизнь</strong>.</p>
+
+                <h2>Meir Bank — это первый шаг к свободе.</h2>
+                <p>Свободе от долга. Свободе от иллюзий. Свободе быть собой.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">&copy; 2024 Meir Bank. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-analytics-compat.js"></script>
+    <script>
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyB6Eadd1DnRI2QRdwxKWOU3NFIAwUW0dck",
+            authDomain: "meir-bank.firebaseapp.com",
+            projectId: "meir-bank",
+            storageBucket: "meir-bank.firebasestorage.app",
+            messagingSenderId: "115346736230",
+            appId: "1:115346736230:web:ec7e8f420e2551d518d9a7",
+            measurementId: "G-BG77YHJE5R"
+        };
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+        const analytics = firebase.analytics();
+    </script>
+</body>
+</html>
